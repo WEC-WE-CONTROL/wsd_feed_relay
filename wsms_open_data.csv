@@ -113,12 +113,13 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026120216610|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|02-12-2026 09:57|02-12-2026 11:48|AREA AROUND LO TSZ TIN TSUEN|盧慈田村一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120216611|Fresh Water|食水|Yuen Long|元朗區|Emergency|緊急停水|02-12-2026 09:59|02-12-2026 10:36|AREA AROUND LAMP POST BD0264 SHAM CHUNG TSUEN|深涌村 近燈柱BD0264一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120216612|Fresh Water|食水|Yuen Long|元朗區|Emergency|緊急停水|02-12-2026 10:02|02-12-2026 10:49|AREA AROUND LAMP POST VD3864 WANG TOI SHAN WING NING LEI|橫台山永寧里 近燈柱VD3864一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
-2026120216613|Fresh Water|食水|North|北區|Emergency|緊急停水|02-12-2026 10:03|| SZE TAU LENG, SAN UK TSAI, TAN CHUK HANG|獅頭嶺, 新屋仔, 丹竹坑|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
-2026120216614|Fresh Water|食水|North|北區|Emergency|緊急停水|02-12-2026 10:00||HANG TAU TSUEN|坑頭村|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026120216613|Fresh Water|食水|North|北區|Emergency|緊急停水|02-12-2026 10:03|02-12-2026 12:03| SZE TAU LENG, SAN UK TSAI, TAN CHUK HANG|獅頭嶺, 新屋仔, 丹竹坑|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
+2026120216614|Fresh Water|食水|North|北區|Emergency|緊急停水|02-12-2026 10:00|02-12-2026 12:00|HANG TAU TSUEN|坑頭村|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120216615|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|02-12-2026 10:08|02-12-2026 10:51|AREA AROUND LAMP POST V8532 TAI WO TSUEN|大窩村 近燈柱V8532一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120216616|Fresh Water|食水|Tuen Mun|屯門區|Emergency|緊急停水|02-12-2026 10:00|02-12-2026 11:14|PART OF TAI LAM CHUNG ROAD|部份大欖涌道|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
-2026120216617|Fresh And Salt Water|食水及鹹水|Yuen Long|元朗區|Emergency|緊急停水|02-12-2026 10:15||AREA AROUND NG KA TSUEN NEAR LAMP POST FA7002|吳家村近燈桂FA7002一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
-2026120216618|Fresh Water|食水|Sha Tin|沙田區|Emergency|緊急停水|02-12-2026 10:41||HIN TIN VILLAGE|顯田村 |Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026120216617|Fresh And Salt Water|食水及鹹水|Yuen Long|元朗區|Emergency|緊急停水|02-12-2026 10:15|02-12-2026 12:00|AREA AROUND NG KA TSUEN NEAR LAMP POST FA7002|吳家村近燈桂FA7002一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
+2026120216618|Fresh Water|食水|Sha Tin|沙田區|Emergency|緊急停水|02-12-2026 10:41|02-12-2026 12:40|HIN TIN VILLAGE|顯田村 |Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
 2026120216619|Salt Water|鹹水|Tsuen Wan|荃灣區|Emergency|緊急停水|02-12-2026 10:50||EAST ASIA GARDENS, WEALTHY GARDEN, TSUEN WAN GARDEN, PANDA HOTEL|東亞花園, 富麗花園, 荃灣花園, 悅來酒店|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
 2026120216620|Fresh Water|食水|Yuen Long|元朗區|Planned|計劃停水|02-12-2026 10:53|02-12-2026 11:27|AREA AROUND LAMP POST VG4950 NEAR TAI KONG PO **Fresh water for flushing purpose is also affected** |大江埔近燈柱VG4950一帶 **沖廁用食水亦同時暫停**|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
-2026120216624|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|02-12-2026 11:50||AREA AROUND LO TSZ TIN TSUEN|盧慈田村一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026120216624|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|02-12-2026 11:50|02-12-2026 12:30|AREA AROUND LO TSZ TIN TSUEN|盧慈田村一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
+2026120216628|Fresh Water|食水|Eastern|東區|Planned|計劃停水|09-12-2026 10:00||Tung Lam Court Fire Hydrant No. PH1905, PH1163|東霖苑 消防栓編號. PH1905, PH1163|Replacement and rehabilitation of water mains|更換及修復水管計劃|Suspension not yet started|停水仍未開始
