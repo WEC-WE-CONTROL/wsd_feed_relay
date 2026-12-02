@@ -17,7 +17,7 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026112616376|Fresh Water|食水|Central & Western|中西區|Planned|計劃停水|07-12-2026 22:00||No.1, 1A, 6, 8 Po Shan Road; No.5 Hatton Road; Kotewall Fire Station|寶珊道1, 1A, 6, 8號;  克頓道5號; 旭龢消防局|Valve exercise|水掣測試工作|Suspension not yet started|停水仍未開始
 2026112616391|Fresh Water|食水|Eastern|東區|Planned|計劃停水|30-11-2026 10:00|30-11-2026 16:26|Tung Hei Court|東熹苑|Improvement work of water main/installation|水管改善工程|Supply resumed|供水已恢復
 2026112616392|Fresh Water|食水|Eastern|東區|Planned|計劃停水|01-12-2026 10:00|01-12-2026 14:41|Tung Yan Court|東欣苑|Improvement work of water main/installation|水管改善工程|Supply resumed|供水已恢復
-2026112616395|Fresh Water|食水|Eastern|東區|Planned|計劃停水|02-12-2026 12:00||Newton Harbour View Block 1|麗東海景豪苑1座|Improvement work of water main/installation|水管改善工程|Suspension not yet started|停水仍未開始
+2026112616395|Fresh Water|食水|Eastern|東區|Planned|計劃停水|02-12-2026 12:00||Newton Harbour View Block 1|麗東海景豪苑1座|Improvement work of water main/installation|水管改善工程|Supply being suspended|現正停水
 2026112616398|Fresh Water|食水|Eastern|東區|Planned|計劃停水|03-12-2026 10:00||Newton Harbour View Block 2|麗東海景豪苑2座|Improvement work of water main/installation|水管改善工程|Suspension not yet started|停水仍未開始
 2026112616414|Fresh Water|食水|Yuen Long|元朗區|Planned|計劃停水|04-12-2026 22:00||Area of No 46-48 Wang Lee Street , Yuen Long |元朗宏利街46-48號一帶|Repairing of water main/installation|維修水管工程|Suspension not yet started|停水仍未開始
 2026112916494|Fresh Water|食水|Yau Tsim Mong|油尖旺區|Emergency|緊急停水|29-11-2026 00:00|29-11-2026 02:15|TAI LEE BUILDING|大利樓|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
@@ -123,3 +123,9 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026120216620|Fresh Water|食水|Yuen Long|元朗區|Planned|計劃停水|02-12-2026 10:53|02-12-2026 11:27|AREA AROUND LAMP POST VG4950 NEAR TAI KONG PO **Fresh water for flushing purpose is also affected** |大江埔近燈柱VG4950一帶 **沖廁用食水亦同時暫停**|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120216624|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|02-12-2026 11:50|02-12-2026 12:30|AREA AROUND LO TSZ TIN TSUEN|盧慈田村一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
 2026120216628|Fresh Water|食水|Eastern|東區|Planned|計劃停水|09-12-2026 10:00||Tung Lam Court Fire Hydrant No. PH1905, PH1163|東霖苑 消防栓編號. PH1905, PH1163|Replacement and rehabilitation of water mains|更換及修復水管計劃|Suspension not yet started|停水仍未開始
+2026120216632|Fresh Water|食水|Kwai Tsing|葵青區|Planned|計劃停水|07-12-2026 09:00||Tsing Yi Fire Station  |青衣消防局|Replacement and rehabilitation of water mains|更換及修復水管計劃|Suspension not yet started|停水仍未開始
+2026120216634|Fresh Water|食水|Sai Kung|西貢區|Emergency|緊急停水|02-12-2026 13:45||AREA AROUND SHEUNG YEUNG VILLAGE NEAR LAMP POST V7892|上洋村近燈柱V7892附近一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026120216635|Fresh Water|食水|Islands|離島區|Emergency|緊急停水|02-12-2026 13:47||PART OF TEI TONG TSAI|部分地塘仔|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026120216636|Fresh Water|食水|Yuen Long|元朗區|Emergency|緊急停水|02-12-2026 13:51||AREA AROUND LAMP POST VG2392 TAI KONG PO|大江埔 近燈柱VG2392一帶|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026120216638|Salt Water|鹹水|Kwun Tong|觀塘區|Emergency|緊急停水|02-12-2026 13:55||NOS.28-38 FAN WA STREET|繁華街28-38號|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026120216639|Fresh Water|食水|Tsuen Wan|荃灣區|Emergency|緊急停水|02-12-2026 14:00||KWONG PAN TIN VILLAGE|光板田村|Valve exercise|水掣測試工作|Supply being suspended|現正停水
