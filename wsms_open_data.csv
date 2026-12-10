@@ -136,7 +136,7 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026120916951|Fresh Water|食水|North|北區|Emergency|緊急停水|09-12-2026 16:41|09-12-2026 18:41|AREA AROUND L/P EC0953 IN NG UK TSUEN|吳屋村 燈柱EC0953附近一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120916953|Fresh Water|食水|Central & Western|中西區|Emergency|緊急停水|09-12-2026 22:00|10-12-2026 00:01|NO. 576-588 QUEEN'S ROAD WEST|皇后大道西576-588號|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120916954|Salt Water|鹹水|Kwun Tong|觀塘區|Emergency|緊急停水|09-12-2026 18:20|10-12-2026 05:27|AREA AROND ON TIN STREET|安田街一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
-2026120916955|Salt Water|鹹水|Wan Chai|灣仔區|Emergency|緊急停水|09-12-2026 18:36||NOS. 485-518 LOCKHART ROAD, NOS 482-508 JAFFE ROAD, NOS. 1-3 KING LUNG ROAD, NOS. 24-30 PATERSON STREET|駱克道485-518號, 謝斐道482-508號, 景龍街1-3號, 百德新街24-30號|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026120916955|Salt Water|鹹水|Wan Chai|灣仔區|Emergency|緊急停水|09-12-2026 18:36||NOS. 485-518 LOCKHART ROAD, NOS 482-508 JAFFE ROAD, NOS. 1-3 KING LUNG ROAD, NOS. 24-30 PATERSON STREET,24-30 PERCIVAL STREET|駱克道485-518號, 謝斐道482-508號, 景龍街1-3號, 百德新街24-30號,波斯富街24-30號|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
 2026120916956|Salt Water|鹹水|Kwun Tong|觀塘區|Emergency|緊急停水|09-12-2026 18:32|10-12-2026 05:27|ON TIN STREET|安田街|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120916957|Fresh Water|食水|Wan Chai|灣仔區|Emergency|緊急停水|09-12-2026 18:48|09-12-2026 19:27|NO. 482 JAFFE ROAD, NOS. 485-489 LOCKHART ROAD|謝斐道482號, 駱克道485-489號|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026120916960|Fresh And Salt Water|食水及鹹水|Yuen Long|元朗區|Emergency|緊急停水|09-12-2026 19:24|09-12-2026 20:46|AREA AROUND SHEUNG TSUEN|上村附近一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
@@ -161,3 +161,10 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026121016980|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|10-12-2026 10:33|10-12-2026 12:33|YUEN LENG TSUEN|元嶺村|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026121016985|Fresh Water|食水|North|北區|Emergency|緊急停水|10-12-2026 11:03||LEE UK NEW VILLAGE|李屋新村|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
 2026121016991|Fresh And Salt Water|食水及鹹水|North|北區|Planned|計劃停水|17-12-2026 09:00||Sha Tau Kok Road Ma Liu Shui San Tsuen Sewage Pumping Station   Temporary mains water for flushing is also suspended|沙頭角公路馬料水新村污水泵房 沖廁用食水亦同時暫停|Improvement work of water main/installation|水管改善工程|Suspension not yet started|停水仍未開始
+2026121016995|Salt Water|鹹水|Kwai Tsing|葵青區|Emergency|緊急停水|10-12-2026 14:06|10-12-2026 14:25|TAI WONG HA RESITE VILLAGE|大王下村|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
+2026121016996|Fresh And Salt Water|食水及鹹水|Yuen Long|元朗區|Emergency|緊急停水|10-12-2026 14:10||AREA AROUND YUEN KONG VILALGE NEAR LAMP POST VD9207|元崗村近燈柱VD9207附近一帶|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121016997|Fresh Water|食水|North|北區|Emergency|緊急停水|10-12-2026 14:15||30A KAN TAU TSUEN|簡頭村30A|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121016998|Fresh Water|食水|North|北區|Emergency|緊急停水|10-12-2026 14:20||AREA AROUND LING SHAN TSUEN NEAR LAMPPOST VA5289|靈山村近燈柱VA5289一帶|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121016999|Fresh Water|食水|Sai Kung|西貢區|Emergency|緊急停水|10-12-2026 14:25||AREA OF LAMP POST VA1506, MA YAU TONG|馬游塘近燈柱VA1506一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026121017000|Salt Water|鹹水|Kwai Tsing|葵青區|Emergency|緊急停水|10-12-2026 14:26||NOS 37-99 TAI WONG HA RESITE VILLAGE|大王下村37-99號|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026121017001|Fresh Water|食水|Tuen Mun|屯門區|Emergency|緊急停水|10-12-2026 14:30||PART OF CHOI YUEN TSUEN|部份菜園村|Valve exercise|水掣測試工作|Supply being suspended|現正停水
