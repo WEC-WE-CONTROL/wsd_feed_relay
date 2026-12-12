@@ -131,7 +131,7 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026121117044|Fresh Water|食水|Wan Chai|灣仔區|Emergency|緊急停水|11-12-2026 14:35|11-12-2026 15:50|NOS. 8-20 MARSH ROAD, NOS. 313-430 HENNESSY ROAD, NOS. 315-429 LOCKHART ROAD|馬師道8-20號, 軒尼詩道313-430號, 駱克道315-429號|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026121117045|Fresh Water|食水|Tuen Mun|屯門區|Emergency|緊急停水|11-12-2026 14:45|11-12-2026 16:15|PART OF TSING CHUEN WAI|部份 青磚圍 |Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026121117046|Salt Water|鹹水|Central & Western|中西區|Emergency|緊急停水|11-12-2026 14:45|11-12-2026 22:38|46-78 JERVOIS STREET (EVEN.)|蘇杭街 46-78號 (雙數)|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
-2026121117047|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|11-12-2026 14:52||AREA AROUND LAMP POST VE4996 NEAR WAI TAU TSUEN TAI PO|大埔圍頭村近燈柱VE4996一帶|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121117047|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|11-12-2026 14:52|11-12-2026 16:52|AREA AROUND LAMP POST VE4996 NEAR WAI TAU TSUEN TAI PO|大埔圍頭村近燈柱VE4996一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026121117048|Fresh Water|食水|Yuen Long|元朗區|Emergency|緊急停水|11-12-2026 14:55|11-12-2026 15:38|AREA AROUND LAMP POST V1655 NEAR WANG TOI SHAN WING NING LEI|橫台山永寧里近燈柱V1655一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
 2026121117050|Salt Water|鹹水|Kwai Tsing|葵青區|Emergency|緊急停水|11-12-2026 15:05|12-12-2026 00:00|WAI HING FACTORY BUILDING, LUEN FAT INDUSTRIAL THIRD BUILDING, HENLEY INDUSTRIAL CENTRE|緯興工業大廈, 聯發工業第3大廈, 恒利中心|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
 2026121117055|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|11-12-2026 15:26|11-12-2026 17:28|KAM SHAN TSUEN|錦山村|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
@@ -148,3 +148,5 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026121217074|Fresh Water|食水|Tsuen Wan|荃灣區|Emergency|緊急停水|12-12-2026 09:00||NOS 4 HAU TEI SQUARE, NOS 59 TAI HO ROAD|鱟地坊4號, 大河道59號|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
 2026121217075|Salt Water|鹹水|Tsuen Wan|荃灣區|Emergency|緊急停水|12-12-2026 09:50||NO.9-63 HEUNG WO STREET, NO.120-188 SHA TSUI ROAD (EVENS.)|享和街9-63號, 沙咀道120-188號(雙數)|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
 2026121217076|Fresh Water|食水|Islands|離島區|Emergency|緊急停水|12-12-2026 09:50||AREA AROUND TAI O YEE CHUN|大澳二涌一帶|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026121217077|Fresh Water|食水|North|北區|Emergency|緊急停水|12-12-2026 10:30||AREA AROUND LAMP POST EB7388 AT PING CHE ROAD|坪輋路 近燈柱EB7388 一帶|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121217078|Salt Water|鹹水|Wong Tai Sin|黃大仙區|Emergency|緊急停水|12-12-2026 10:25||Nos. 1 - 33  KAM WING STREET|錦榮街 1 -33號|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
