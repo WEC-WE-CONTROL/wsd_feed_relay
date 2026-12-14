@@ -95,7 +95,7 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026121417112|Salt Water|鹹水|Eastern|東區|Planned|計劃停水|14-12-2026 10:00||ROYAL TERRACE|御皇臺|轉用海水沖廁工程|SALT WATER CONVERSION WORKS|Suspension not yet started|停水仍未開始
 2026121417113|Fresh Water|食水|North|北區|Emergency|緊急停水|14-12-2026 09:45|14-12-2026 10:09|TAI YUEN TSUEN LANE NO.1|大元村一巷|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
 2026121417115|Fresh Water|食水|Yau Tsim Mong|油尖旺區|Planned|計劃停水|21-12-2026 10:00||One Silversea The Olympian Hong Kong  Remark: only fire service water is affected|一號銀海 香港遨凱酒店  備注: 只影響消防用水|Installation of meter(s)|水錶安裝工程|Suspension not yet started|停水仍未開始
-2026121417117|Fresh Water|食水|North|北區|Emergency|緊急停水|14-12-2026 10:09||SHEK WU SAN TSUEN|石湖新村|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026121417117|Fresh Water|食水|North|北區|Emergency|緊急停水|14-12-2026 10:09|14-12-2026 12:09|SHEK WU SAN TSUEN|石湖新村|Emergency repairing of water main/installation|緊急維修水管工程|Supply resumed|供水已恢復
 2026121417120|Fresh Water|食水|Sai Kung|西貢區|Emergency|緊急停水|14-12-2026 10:39|14-12-2026 11:39|SAI KUNG TUI MIN HOI, MARINE POLICE EAST DIVISION, AREA AROUND SAI KUNG SEWAGE TREATMENT WORKS |西貢對面海, 水警東分區, 西貢污水處理廠及附近一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026121417121|Fresh Water|食水|Yuen Long|元朗區|Emergency|緊急停水|14-12-2026 10:41|14-12-2026 10:52|TAI WAI TSUEN|大圍村|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
 2026121417123|Fresh And Salt Water|食水及鹹水|Yuen Long|元朗區|Emergency|緊急停水|14-12-2026 10:48|14-12-2026 11:10|POK WAI TSUEN|壆圍村|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
@@ -105,3 +105,12 @@ SUSPENSION_ID|WATER_TYPE_DESCRIPTION|WATER_TYPE_DESCRIPTION_ZHT|DISTRICT_ENG|DIS
 2026121417130|Fresh Water|食水|Kwai Tsing|葵青區|Planned|計劃停水|21-12-2026 10:00||Nos. 1 – 63 Tsing Yi Hui, Refuse Collection Point (Tsing Yi Hui) Fire Hydrant Nos.: PH7032, PH7033, PH7034 and PH7035|青衣墟 1– 63號 , 垃圾站(青衣墟) 消防栓編號: PH7032, PH7033, PH7034 and PH7035|Replacement and rehabilitation of water mains|更換及修復水管計劃|Suspension not yet started|停水仍未開始
 2026121417131|Fresh Water|食水|Sai Kung|西貢區|Emergency|緊急停水|14-12-2026 13:49||HANG HAU TSUEN|坑口村|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
 2026121417132|Fresh Water|食水|Wan Chai|灣仔區|Planned|計劃停水|21-12-2026 22:00||Wanchai Tower, Immigration Tower, Revenue Tower  |灣仔政府大樓, 入境事務大樓, 稅務大樓 |Replacement and rehabilitation of water mains|更換及修復水管計劃|Suspension not yet started|停水仍未開始
+2026121417133|Salt Water|鹹水|Kwai Tsing|葵青區|Emergency|緊急停水|14-12-2026 14:10|14-12-2026 14:45|1-99 TAI WONG HA RESITE VILLAGE|大王下村 1-99號|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
+2026121417135|Salt Water|鹹水|Tsuen Wan|荃灣區|Emergency|緊急停水|14-12-2026 14:00||TSUEN WING STREET PLAYGROUND, PO YIP BUILDING|荃榮街遊樂場, 寶業大廈|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026121417136|Fresh And Salt Water|食水及鹹水|Yuen Long|元朗區|Emergency|緊急停水|14-12-2026 14:25|14-12-2026 14:48|AREA AROUND FUNG KAT HEUNG NEAR LAMP POST VD6150|逢吉鄉近燈柱VD6150附近一帶|Valve exercise|水掣測試工作|Supply resumed|供水已恢復
+2026121417138|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|14-12-2026 14:35||AREA OF NAM WA PO|南華莆一帶|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121417139|Fresh Water|食水|Yuen Long|元朗區|Emergency|緊急停水|14-12-2026 14:40||PART OF SHUI BIN VILLAGE|部份水邊村|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
+2026121417140|Fresh Water|食水|North|北區|Emergency|緊急停水|14-12-2026 14:40||AREA OF LAMP POST EB7390, PING CHE ROAD, TONG FONG TSUEN|坪輋路近燈柱EB7390一帶, 塘坊村|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121417142|Fresh Water|食水|Tai Po|大埔區|Emergency|緊急停水|14-12-2026 14:45||AREA AROUND SAM MUN TSAI NEW VILLAGE NEAR LAMP POST VE3292|三門仔新村近燈柱VE3292一帶|Valve exercise|水掣測試工作|Supply being suspended|現正停水
+2026121417143|Fresh Water|食水|Eastern|東區|Emergency|緊急停水|14-12-2026 22:00||1 SHAU KEI WAN ROAD|筲箕灣道1號|Emergency repairing of water main/installation|緊急維修水管工程|Suspension not yet started|停水仍未開始
+2026121417144|Fresh Water|食水|North|北區|Emergency|緊急停水|14-12-2026 15:00||TAI YUEN VILLAGE LANE 1|大元村1巷|Emergency repairing of water main/installation|緊急維修水管工程|Supply being suspended|現正停水
